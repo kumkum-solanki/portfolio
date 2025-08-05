@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kumkum Solanki Portfolio</title>
+  <style>
+    :root {
+      --sage-green: #cdd8b4;
+      --light-mint: #e9edc9;
+      --off-white: #fefae0;
+      --soft-cream: #fdf6c2;
+      --soft-brown: #d4a373;
+      --text-dark: #2f2f2f;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Arial', sans-serif;
+      background: var(--sage-green);
+      color: var(--text-dark);
+    }
+
+    header {
+      background: var(--soft-brown);
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: var(--off-white);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: var(--soft-cream);
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+      margin-bottom: 20px;
+      background: var(--light-mint);
+    }
+
+    h2 {
+      color: var(--soft-brown);
+      margin-bottom: 20px;
+    }
+
+    .projects {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--off-white);
+      padding: 20px;
+      width: 280px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    }
+
+    .card a {
+      text-decoration: none;
+      color: var(--soft-brown);
+      font-weight: bold;
+    }
+
+    .skills-list {
+      display: inline-block;
+      text-align: left;
+      background: var(--off-white);
+      padding: 15px 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      margin-top: 20px;
+    }
+
+    .skills-list li {
+      margin: 8px 0;
+    }
+
+    footer {
+      background: var(--soft-brown);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    a {
+      color: var(--soft-brown);
+    }
+
+    a:hover {
+      color: var(--soft-cream);
+    }
+
+    @media (max-width: 768px) {
+      .projects {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .card {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Kumkum Solanki</h1>
+    <h1>Enroll No: 240905040064</h1>
+    <p>BTech Computer Engineering Student</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I’m a computer engineering student in BTech, currently in my 3rd semester. I enjoy creating interactive and responsive websites using modern web technologies.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li>HTML, CSS, JavaScript</li>
+      <li>MySQL</li>
+      <li>Responsive Design & Flexbox</li>
+      <li>Git, GitHub, VS Code</li>
+      <li>Teamwork & Time Management</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>GMIU website</h3>
+        <p>A GMIU website using HTML, CSS, and GitHub Pages. </p>
+        <a href="https://kumkum-solanki.github.io/gmiu/" target="_blank">View Project</a>
+      </div>
+      <div class="card">
+        <h3>Favourite Cartoons</h3>
+        <p>Designed and coded a Favourite cartoon list using modern HTML/CSS layout.</p>
+        <a href="https://kumkum-solanki.github.io/index/" target="_blank">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:solankikumkum29@gmail.com" style="color: brown">solankikumkum29@gmail.com</a></p>
+    <p>Phone: <a href="tel:+91 9904802529" style="color: brown">+91 99048 02529</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Kumkum Solanki | All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
